@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Download CapCut APK - Locked</title>
+    <style>
+        /* General Styling */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Card Container */
+        .card {
+            background-color: #1e1e1e;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            text-align: center;
+            max-width: 400px;
+            width: 90%;
+            border: 1px solid #333;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #aaa;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none; /* Important for the <a> tag */
+            box-sizing: border-box; /* Ensures padding doesn't mess up width */
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        /* Youtube Button */
+        .btn-sub {
+            background-color: #FF0000;
+            color: white;
+        }
+        
+        .btn-sub:hover {
+            background-color: #cc0000;
+        }
+
+        /* Download Button */
+        .btn-download {
+            background-color: #00C853;
+            color: white;
+            display: none; /* Hidden by default */
+        }
+
+        .btn-download:hover {
+            background-color: #009624;
+        }
+
+        /* Lock Icon Animation */
+        .icon-container {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        
+        .status-text {
+            margin-top: 10px;
+            font-size: 12px;
+            color: #888;
+            height: 20px; /* Prevents jumping */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon-container">🔒</div>
+        <h2>Link Locked</h2>
+        <p>To get the <strong>CapCut 15.4.0 APK</strong> download link, you must subscribe to our channel first.</p>
+
+        <!-- Step 1: Subscribe -->
+        <button id="subBtn" class="btn btn-sub" onclick="unlockLink()">
+            ▶ Subscribe on YouTube
+        </button>
+
+        <div id="status" class="status-text"></div>
+
+        <!-- Step 2: Download (Hidden initially) -->
+        <!-- I have inserted your MediaFire link below -->
+        <a id="dlBtn" 
+           href="https://www.mediafire.com/file/78ykpsacb4nivwa/capcut-15-4-0.apk/file" 
+           class="btn btn-download" 
+           target="_blank">
+            ⬇️ Download APK
+        </a>
+    </div>
+
+    <script>
+        function unlockLink() {
+            const subBtn = document.getElementById('subBtn');
+            const dlBtn = document.getElementById('dlBtn');
+            const status = document.getElementById('status');
+            const icon = document.querySelector('.icon-container');
+
+            // 1. Open YouTube Link
+            window.open('https://www.youtube.com/@rayyanjeelani?sub_confirmation=1', '_blank');
+
+            // 2. Visual Feedback
+            subBtn.innerHTML = "Checking Subscription...";
+            subBtn.style.opacity = "0.6";
+            status.innerText = "Please wait while we verify...";
+
+            // 3. Unlock the link after 5 seconds
+            setTimeout(() => {
+                subBtn.style.display = "none"; // Hide subscribe button
+                dlBtn.style.display = "block"; // Show download button
+                status.innerText = "Link Unlocked!";
+                status.style.color = "#00C853";
+                
+                icon.innerText = "🔓"; // Change lock icon
+            }, 5000); 
+        }
+    </script>
+
+</body>
+</html>
